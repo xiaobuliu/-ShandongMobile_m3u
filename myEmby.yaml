@@ -13,4 +13,6 @@ payload:
   - DOMAIN-SUFFIX,loseremby.org
   - DOMAIN-SUFFIX,19991998.xyz
   - DOMAIN-SUFFIX,niceduck.lol
+  - DOMAIN-SUFFIX,emby101.origamiart.uk
+  - DOMAIN-SUFFIX,cdn.zhezhi.art
   - SRC-IP-CIDR,154.12.52.149/25
